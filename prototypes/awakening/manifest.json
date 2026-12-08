@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "GHOST FLOW — Awakening UI prototype",
+  "version": "0.0.1",
+  "description": "Local UI prototype. No browsing data capture or AI requests.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Open GHOST FLOW"},
+  "side_panel": {"default_path": "index.html"}
+}
