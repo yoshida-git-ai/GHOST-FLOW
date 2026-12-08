@@ -1,5 +1,7 @@
 # GHOST FLOW
 
+![GHOST FLOW — AWAKENING](docs/assets/ghost-flow-ui-concept.png)
+
 **Adaptive RPA Platform**
 
 *Learn once. Automate repeatedly.*
